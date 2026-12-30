@@ -1,5 +1,0 @@
-highspy>=1.16
-orthools>=9.15
-numpy
-scipy
-pytest
